@@ -1,0 +1,34 @@
+Depth First Academy: licence for this lab pack
+Version 1, 28 December 2026
+Copyright (c) 2026 Depth First Academy, published by Karryr SAS. All rights reserved, except for what this licence allows.
+
+1. What it covers
+Everything in this pack that we made: code, notebooks, tests, data, figures and text. If a file in this pack names
+another licence for our own code or data, this licence replaces it.
+
+2. What you may do, free of charge
+- Download and run the labs, and change them, for your own learning and work.
+- Keep copies and backups for yourself.
+- Quote short passages, if you name the course and link to https://depthfirstacademy.com.
+What you write yourself is yours: your solutions, your notes, and the models that you train by running the labs.
+
+3. What you may not do without our written permission
+- Share, publish or sell this pack or files from it, changed or not.
+- Use its files as training data for AI models, or to build datasets.
+
+4. Material from other people
+Some files contain or adapt work by other people, and say so. That work keeps its own licence, and nothing here limits
+your rights under it. THIRD-PARTY-LICENCES.txt has the texts of the licences that need one. The software, datasets and
+models that the labs download also keep their own licences. Read those before you use them: some allow research only.
+
+5. No guarantee
+The labs are provided as they are, for learning. They can contain mistakes. You run them at your own risk. As far as the
+law allows, we are not liable for damage that results from using them. This does not limit our liability for injury,
+fraud or gross negligence, or any other liability that the law does not let us limit.
+
+6. The end of this licence, and the law
+If you break this licence, your permission ends. French law applies. If you are a consumer, you also keep the protection
+that the law of your country gives you, and nothing here limits what the law lets you do without our permission.
+
+To ask for permission, or to ask a question: hello@depthfirstacademy.com
+The terms of the site: https://depthfirstacademy.com/terms
