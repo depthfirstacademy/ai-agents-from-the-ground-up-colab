@@ -56,5 +56,9 @@ The course, its chapters and the downloadable lab pack are at https://depthfirst
 | [Ten public incidents, read with one form, run it yourself](https://colab.research.google.com/github/depthfirstacademy/ai-agents-from-the-ground-up-colab/blob/main/ch44_reading_incidents.ipynb) | [view](ch44_reading_incidents.ipynb) |
 | [The tools of the capstone studio, run them yourself](https://colab.research.google.com/github/depthfirstacademy/ai-agents-from-the-ground-up-colab/blob/main/ch45_capstone_studio.ipynb) | [view](ch45_capstone_studio.ipynb) |
 | [Which news is worth your time, run it yourself](https://colab.research.google.com/github/depthfirstacademy/ai-agents-from-the-ground-up-colab/blob/main/ch46_keeping_up.ipynb) | [view](ch46_keeping_up.ipynb) |
+| [What a score means, run it yourself](https://colab.research.google.com/github/depthfirstacademy/ai-agents-from-the-ground-up-colab/blob/main/ch47_what_a_score_means.ipynb) | [view](ch47_what_a_score_means.ipynb) |
+| [Time horizons, run it yourself](https://colab.research.google.com/github/depthfirstacademy/ai-agents-from-the-ground-up-colab/blob/main/ch48_long_tasks_and_the_time_horizon.ipynb) | [view](ch48_long_tasks_and_the_time_horizon.ipynb) |
+| [What could it do, run it yourself](https://colab.research.google.com/github/depthfirstacademy/ai-agents-from-the-ground-up-colab/blob/main/ch49_what_could_it_do.ipynb) | [view](ch49_what_could_it_do.ipynb) |
+| [Rare failures and safety cases, run it yourself](https://colab.research.google.com/github/depthfirstacademy/ai-agents-from-the-ground-up-colab/blob/main/ch50_rare_failures_and_safety_cases.ipynb) | [view](ch50_rare_failures_and_safety_cases.ipynb) |
 
 Licence: [LICENSE.txt](LICENSE.txt). Free for your own learning and work; all other rights reserved.
